@@ -1,23 +1,34 @@
-# Sinyal İşleme Ödevi
+# DTMF Keypad & Signal Visualization
 
-Tkinter ile DTMF klavye ve sinyal grafikleri (Task 1 & Task 2).
+A Tkinter-based application for DTMF tone generation and signal plotting.
 
-## Gereksinimler
+## Features
+
+- **Task 1 — Signal Plots:** Visualize individual frequency components (f1, f2, f3) and their composite sum signal.
+- **Task 2 — DTMF Keypad:** Click buttons or press keys (numpad / top-row digits) to generate and play DTMF tones with real-time waveform display.
+
+## Requirements
 
 - Python 3.8+
 - numpy, matplotlib, sounddevice
 
-## Kurulum
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Çalıştırma
+## Usage
 
 ```bash
 python hw1.py
 ```
 
-- **Task 1:** "TASK 1 Grafiklerini Göster" ile f1, f2, f3 ve toplam sinyal grafikleri.
-- **Task 2:** DTMF tuşlarına tıklayarak veya klavyeden (numpad / üst sıra) ses ve grafik.
+## Technical Details
+
+| Parameter | Value |
+|---|---|
+| Sampling Rate | 8000 Hz |
+| Tone Duration | 300 ms |
+| DTMF Layout | Standard 4x4 (0–9, A–D, *, #) |
+| Base Frequency (f0) | 47 Hz |
